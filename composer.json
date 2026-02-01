@@ -1,5 +1,5 @@
 {
-    "name": "yourname/wc-sheets-sync",
+    "name": "yourname/synchrosheet",
     "description": "Two-way WooCommerce Google Sheets sync",
     "type": "wordpress-plugin",
     "require": {
