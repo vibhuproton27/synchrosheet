@@ -1,0 +1,27 @@
+# WordPress Plugin Development Rules
+
+## Project Context
+- WordPress plugin: WC Sheets Sync
+- Two-way sync between WooCommerce orders and Google Sheets
+- Using Google API PHP Client v2.19
+- Target WordPress 6.7+, WooCommerce 9.4+, PHP 8.1+
+
+## Coding Standards
+- Follow WordPress Coding Standards (WPCS)
+- Use WordPress functions over raw PHP where possible
+- Prefix all functions/classes with `wc_sheets_sync_` or `WC_Sheets_`
+- Sanitize inputs, escape outputs, use nonces
+- Use WordPress actions/filters over direct calls
+
+## Architecture
+- Main file: wc-sheets-sync.php
+- Classes in: includes/ folder with `class-` prefix
+- Use singleton pattern for main classes
+- Hook into WooCommerce actions, not REST API
+
+## AI Assistant Guidelines
+- Suggest WordPress-native solutions first
+- Always include security measures (sanitization, validation, nonces)
+- Provide complete working code, not snippets
+- Include inline documentation
+- Reference WordPress Codex when relevant

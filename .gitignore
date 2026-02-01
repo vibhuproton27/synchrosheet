@@ -1,0 +1,24 @@
+# Composer
+/vendor/
+composer.phar
+composer.lock
+
+# WordPress
+.wp-env/
+wp-content/
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+debug.log
